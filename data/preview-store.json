@@ -1,0 +1,1801 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "nama_lengkap": "Administrator Utama",
+      "email": "admin@toko.local",
+      "password_hash": "$2b$10$eJgEhrwtoDGVIxp9CzYLZOtxWIVzPpdVkTSBRh3CBK5oZfREVmUrS",
+      "role": "SUPERADMIN",
+      "is_superadmin": true,
+      "must_change_password": false,
+      "tema_preferensi": "system",
+      "shortcut_json": {},
+      "aktif": true,
+      "last_login_at": "2026-12-03T15:57:39.799Z"
+    }
+  ],
+  "pengaturan": {
+    "nama_perusahaan": "TOKO",
+    "alamat": "Jl. Raya Perdagangan No. 10, Jakarta",
+    "telepon": "(021) 555-0199",
+    "npwp": "01.000.000.0-000.000",
+    "logo_url": "",
+    "logo_data": "",
+    "printer_ukuran_kertas": "80MM",
+    "footer_nota": "Terima kasih telah berbelanja. Barang yang sudah dibeli dapat ditukar sesuai ketentuan.",
+    "tema_default": "light",
+    "backup_config": {
+      "lokasi": "./backups",
+      "autoOnExit": false,
+      "intervalMinutes": 0,
+      "retensi": 10
+    },
+    "shortcut_default": {
+      "tambah_penjualan": "F5",
+      "tambah_pembelian": "F6",
+      "cari": "Ctrl+K",
+      "simpan": "Ctrl+S",
+      "tutup": "Escape"
+    },
+    "connection_token": "62b822830ca362ab0a03e983311f59c7ff1b4bcf44571f0b",
+    "updated_at": "2026-11-29T17:12:24.004Z"
+  },
+  "auditLogs": [
+    {
+      "id": 23,
+      "waktu": "2026-12-03T15:58:05.459Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "PENJUALAN",
+      "aksi": "TAMBAH",
+      "record_id": "PJ-202612-00001",
+      "data_lama": null,
+      "data_baru": {
+        "no_bukti": "PJ-202612-00001",
+        "total": 80000,
+        "status": "LUNAS"
+      },
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 22,
+      "waktu": "2026-12-03T15:57:39.804Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 21,
+      "waktu": "2026-12-03T15:19:28.479Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "USER_AKSES",
+      "aksi": "UBAH",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin",
+        "role": "SUPERADMIN",
+        "aktif": true
+      },
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 20,
+      "waktu": "2026-12-03T15:19:20.416Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "USER_AKSES",
+      "aksi": "HAPUS",
+      "record_id": "2",
+      "data_lama": {
+        "username": "edi"
+      },
+      "data_baru": null,
+      "perangkat": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 19,
+      "waktu": "2026-12-03T15:18:55.922Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "KARYAWAN",
+      "aksi": "HAPUS",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": null,
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 18,
+      "waktu": "2026-12-03T15:18:54.254Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "KARYAWAN",
+      "aksi": "HAPUS",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": null,
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 17,
+      "waktu": "2026-12-03T15:18:46.307Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "KARYAWAN",
+      "aksi": "TAMBAH",
+      "record_id": "2",
+      "data_lama": null,
+      "data_baru": {
+        "id": 2,
+        "kode": "AL",
+        "nama": "ALI",
+        "jabatan": "SALES",
+        "telepon": "0895379997989",
+        "email": "",
+        "alamat": "",
+        "komisi_persen": 0,
+        "aktif": true
+      },
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 16,
+      "waktu": "2026-11-30T14:54:04.344Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 15,
+      "waktu": "2026-11-29T17:12:24.005Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "KONEKSI_MULTIPENGGUNA",
+      "aksi": "PENGATURAN",
+      "record_id": "TOKEN",
+      "data_lama": null,
+      "data_baru": {
+        "aksi": "Regenerasi token link koneksi multi-pengguna"
+      },
+      "perangkat": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 14,
+      "waktu": "2026-11-29T17:11:15.526Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 13,
+      "waktu": "2026-11-29T16:14:57.185Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "USER_AKSES",
+      "aksi": "TAMBAH",
+      "record_id": "2",
+      "data_lama": null,
+      "data_baru": {
+        "username": "edi",
+        "role": "KASIR",
+        "is_superadmin": true
+      },
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 12,
+      "waktu": "2026-11-29T16:14:16.277Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 11,
+      "waktu": "2026-11-29T15:58:57.078Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "UBAH",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "aksi": "Pengguna mengganti password"
+      },
+      "perangkat": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 10,
+      "waktu": "2026-11-29T15:58:47.235Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Mobile Sa",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 9,
+      "waktu": "2026-11-29T15:57:06.280Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "PELANGGAN",
+      "aksi": "UBAH",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "id": 1,
+        "kode": "CASH",
+        "nama": "CASH",
+        "kontak": "-",
+        "telepon": "-",
+        "email": "",
+        "alamat": "Pelanggan Tunai / Eceran",
+        "level_harga": "UMUM",
+        "limit_kredit": 0,
+        "saldo_awal_piutang": 0,
+        "termin_id": 1,
+        "aktif": true
+      },
+      "perangkat": "Web Browser",
+      "ip_address": "169.254.169.126"
+    },
+    {
+      "id": 8,
+      "waktu": "2026-11-29T15:47:26.625Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 7,
+      "waktu": "2026-11-29T15:47:17.892Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "SIMULASI_HARGA",
+      "aksi": "UBAH",
+      "record_id": "1",
+      "data_lama": [
+        {
+          "id": 1,
+          "kode": "BRG-001",
+          "harga_jual": 75500
+        }
+      ],
+      "data_baru": {
+        "keterangan": "Urungkan penerapan harga jual",
+        "items": [
+          {
+            "id": 1,
+            "kode": "BRG-001",
+            "harga_jual": 75000
+          }
+        ]
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 6,
+      "waktu": "2026-11-29T15:47:17.741Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "SIMULASI_HARGA",
+      "aksi": "UBAH",
+      "record_id": "1",
+      "data_lama": [
+        {
+          "id": 1,
+          "kode": "BRG-001",
+          "harga_jual": 75000
+        }
+      ],
+      "data_baru": {
+        "keterangan": "Terapkan simulasi harga jual",
+        "items": [
+          {
+            "id": 1,
+            "kode": "BRG-001",
+            "harga_jual": 75500
+          }
+        ]
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 5,
+      "waktu": "2026-11-29T15:47:17.381Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 4,
+      "waktu": "2026-11-29T15:46:07.501Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "SIMULASI_HARGA",
+      "aksi": "UBAH",
+      "record_id": "1",
+      "data_lama": [
+        {
+          "id": 1,
+          "kode": "BRG-001",
+          "harga_jual": 75000
+        }
+      ],
+      "data_baru": {
+        "keterangan": "Terapkan simulasi harga jual",
+        "items": [
+          {
+            "id": 1,
+            "kode": "BRG-001",
+            "harga_jual": 75500
+          }
+        ]
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 3,
+      "waktu": "2026-11-29T15:46:07.102Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 2,
+      "waktu": "2026-11-29T15:31:42.614Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "AUTENTIKASI",
+      "aksi": "LOGIN",
+      "record_id": "1",
+      "data_lama": null,
+      "data_baru": {
+        "username": "admin"
+      },
+      "perangkat": "curl/7.88.1",
+      "ip_address": "127.0.0.1"
+    },
+    {
+      "id": 1,
+      "waktu": "2026-11-29T15:04:03.215Z",
+      "user_id": 1,
+      "username": "admin",
+      "modul": "SISTEM",
+      "aksi": "TAMBAH",
+      "record_id": "SEED",
+      "data_lama": null,
+      "data_baru": {
+        "keterangan": "Inisialisasi data awal TOKO (10 barang, 5 kategori, 15 akun COA)"
+      },
+      "perangkat": "Server Preview",
+      "ip_address": "127.0.0.1"
+    }
+  ],
+  "counts": {
+    "barang": 10,
+    "pelanggan": 3,
+    "supplier": 2,
+    "gudang": 1,
+    "kategori": 5,
+    "satuan": 6,
+    "termin": 4,
+    "coa": 15,
+    "totalNilaiStok": 9764500,
+    "stokMinimumCount": 0
+  },
+  "master": {
+    "kategori": [
+      {
+        "id": 1,
+        "kode": "KAT-01",
+        "nama": "Sembako",
+        "deskripsi": "Kebutuhan pokok harian",
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "KAT-02",
+        "nama": "Minuman",
+        "deskripsi": "Air mineral, teh, kopi, dan minuman kemasan",
+        "aktif": true
+      },
+      {
+        "id": 3,
+        "kode": "KAT-03",
+        "nama": "Makanan Ringan",
+        "deskripsi": "Biskuit, snack, dan camilan",
+        "aktif": true
+      },
+      {
+        "id": 4,
+        "kode": "KAT-04",
+        "nama": "Kebutuhan Rumah Tangga",
+        "deskripsi": "Sabun, deterjen, pembersih",
+        "aktif": true
+      },
+      {
+        "id": 5,
+        "kode": "KAT-05",
+        "nama": "Alat Tulis & Perlengkapan",
+        "deskripsi": "ATK dan perlengkapan toko",
+        "aktif": true
+      }
+    ],
+    "satuan": [
+      {
+        "id": 1,
+        "kode": "PCS",
+        "nama": "Pieces",
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "DUS",
+        "nama": "Dus / Karton",
+        "aktif": true
+      },
+      {
+        "id": 3,
+        "kode": "PACK",
+        "nama": "Pack",
+        "aktif": true
+      },
+      {
+        "id": 4,
+        "kode": "KG",
+        "nama": "Kilogram",
+        "aktif": true
+      },
+      {
+        "id": 5,
+        "kode": "LITER",
+        "nama": "Liter",
+        "aktif": true
+      },
+      {
+        "id": 6,
+        "kode": "BOTOL",
+        "nama": "Botol",
+        "aktif": true
+      }
+    ],
+    "gudang": [
+      {
+        "id": 1,
+        "kode": "GDG-01",
+        "nama": "Gudang Utama",
+        "alamat": "Jl. Merdeka No. 1, Pusat",
+        "penanggung_jawab": "Kepala Gudang",
+        "aktif": true
+      }
+    ],
+    "termin": [
+      {
+        "id": 1,
+        "kode": "TUNAI",
+        "nama": "Tunai (COD)",
+        "jumlah_hari": 0,
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "NET7",
+        "nama": "Tempo 7 Hari",
+        "jumlah_hari": 7,
+        "aktif": true
+      },
+      {
+        "id": 3,
+        "kode": "NET14",
+        "nama": "Tempo 14 Hari",
+        "jumlah_hari": 14,
+        "aktif": true
+      },
+      {
+        "id": 4,
+        "kode": "NET30",
+        "nama": "Tempo 30 Hari",
+        "jumlah_hari": 30,
+        "aktif": true
+      }
+    ],
+    "coa": [
+      {
+        "id": 1,
+        "kode": "1-1001",
+        "nama": "Kas Tunai",
+        "tipe": "ASET",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "1-1002",
+        "nama": "Kas Bank BCA",
+        "tipe": "ASET",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 3,
+        "kode": "1-1201",
+        "nama": "Piutang Usaha",
+        "tipe": "ASET",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 4,
+        "kode": "1-1301",
+        "nama": "Persediaan Barang Dagang",
+        "tipe": "ASET",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 5,
+        "kode": "1-1401",
+        "nama": "PPN Masukan",
+        "tipe": "ASET",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 6,
+        "kode": "2-1001",
+        "nama": "Hutang Usaha",
+        "tipe": "KEWAJIBAN",
+        "parent_id": null,
+        "saldo_normal": "KREDIT",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 7,
+        "kode": "2-1101",
+        "nama": "PPN Keluaran",
+        "tipe": "KEWAJIBAN",
+        "parent_id": null,
+        "saldo_normal": "KREDIT",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 8,
+        "kode": "3-1001",
+        "nama": "Modal Pemilik",
+        "tipe": "MODAL",
+        "parent_id": null,
+        "saldo_normal": "KREDIT",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 9,
+        "kode": "3-1002",
+        "nama": "Saldo Awal Persediaan / Ekuitas",
+        "tipe": "MODAL",
+        "parent_id": null,
+        "saldo_normal": "KREDIT",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 10,
+        "kode": "4-1001",
+        "nama": "Pendapatan Penjualan",
+        "tipe": "PENDAPATAN",
+        "parent_id": null,
+        "saldo_normal": "KREDIT",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 11,
+        "kode": "4-1002",
+        "nama": "Retur Penjualan",
+        "tipe": "PENDAPATAN",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 12,
+        "kode": "5-1001",
+        "nama": "Harga Pokok Penjualan (HPP)",
+        "tipe": "HPP",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 13,
+        "kode": "6-1001",
+        "nama": "Beban Penyesuaian Stok",
+        "tipe": "BEBAN",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 14,
+        "kode": "6-1002",
+        "nama": "Beban Operasional Toko",
+        "tipe": "BEBAN",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      },
+      {
+        "id": 15,
+        "kode": "6-1003",
+        "nama": "Beban Gaji Karyawan",
+        "tipe": "BEBAN",
+        "parent_id": null,
+        "saldo_normal": "DEBET",
+        "is_header": false,
+        "aktif": true
+      }
+    ],
+    "supplier": [
+      {
+        "id": 1,
+        "kode": "SUP-001",
+        "nama": "PT Sumber Makmur Distribusi",
+        "kontak": "Hendra Wijaya",
+        "telepon": "0215551234",
+        "email": "sales@sumbermakmur.example.com",
+        "alamat": "Kawasan Pergudangan Blok A2",
+        "npwp": "01.234.567.8-011.000",
+        "termin_id": 4,
+        "saldo_awal_hutang": 0,
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "SUP-002",
+        "nama": "CV Jaya Abadi Sentosa",
+        "kontak": "Dewi Lestari",
+        "telepon": "0215559876",
+        "email": "order@jayaabadi.example.com",
+        "alamat": "Jl. Raya Logistik Km 14",
+        "npwp": "02.345.678.9-022.000",
+        "termin_id": 3,
+        "saldo_awal_hutang": 0,
+        "aktif": true
+      }
+    ],
+    "pelanggan": [
+      {
+        "id": 1,
+        "kode": "CASH",
+        "nama": "CASH",
+        "kontak": "-",
+        "telepon": "-",
+        "email": "",
+        "alamat": "Pelanggan Tunai / Eceran",
+        "level_harga": "UMUM",
+        "limit_kredit": 0,
+        "saldo_awal_piutang": 0,
+        "termin_id": 1,
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "PLG-001",
+        "nama": "Warung Berkah Jaya",
+        "kontak": "Budi Santoso",
+        "telepon": "081234567890",
+        "email": "berkah@example.com",
+        "alamat": "Jl. Pasar Baru No. 12",
+        "level_harga": "GROSIR",
+        "limit_kredit": 15000000,
+        "saldo_awal_piutang": 0,
+        "termin_id": 3,
+        "aktif": true
+      },
+      {
+        "id": 3,
+        "kode": "PLG-002",
+        "nama": "Koperasi Karyawan Sejahtera",
+        "kontak": "Siti Aminah",
+        "telepon": "081398765432",
+        "email": "koperasi@example.com",
+        "alamat": "Jl. Industri Raya No. 8",
+        "level_harga": "MEMBER",
+        "limit_kredit": 25000000,
+        "saldo_awal_piutang": 0,
+        "termin_id": 4,
+        "aktif": true
+      }
+    ],
+    "karyawan": [
+      {
+        "id": 1,
+        "kode": "KRY-001",
+        "nama": "Rizky Pratama",
+        "jabatan": "Sales & Kasir",
+        "telepon": "081200001111",
+        "email": "rizky@toko.local",
+        "alamat": "Jakarta Selatan",
+        "komisi_persen": 1.5,
+        "aktif": false
+      },
+      {
+        "id": 2,
+        "kode": "AL",
+        "nama": "ALI",
+        "jabatan": "SALES",
+        "telepon": "0895379997989",
+        "email": "",
+        "alamat": "",
+        "komisi_persen": 0,
+        "aktif": true
+      }
+    ],
+    "barang": [
+      {
+        "id": 1,
+        "kode": "BRG-001",
+        "barcode": "8991001000011",
+        "nama": "Beras Premium Pandan Wangi 5 Kg",
+        "kategori_id": 1,
+        "satuan_dasar_id": 3,
+        "gudang_default_id": 1,
+        "harga_beli": 64000,
+        "hpp_terakhir": 64000,
+        "harga_jual": 75000,
+        "harga_grosir": 72000,
+        "stok_awal": 45,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 10,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 2,
+        "kode": "BRG-002",
+        "barcode": "8991001000028",
+        "nama": "Minyak Goreng Sawit 2 Liter",
+        "kategori_id": 1,
+        "satuan_dasar_id": 3,
+        "gudang_default_id": 1,
+        "harga_beli": 31500,
+        "hpp_terakhir": 31500,
+        "harga_jual": 37000,
+        "harga_grosir": 35500,
+        "stok_awal": 60,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 15,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 3,
+        "kode": "BRG-003",
+        "barcode": "8991001000035",
+        "nama": "Gula Pasir Putih 1 Kg",
+        "kategori_id": 1,
+        "satuan_dasar_id": 4,
+        "gudang_default_id": 1,
+        "harga_beli": 15000,
+        "hpp_terakhir": 15000,
+        "harga_jual": 18000,
+        "harga_grosir": 17000,
+        "stok_awal": 80,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 20,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 4,
+        "kode": "BRG-004",
+        "barcode": "8991002000042",
+        "nama": "Air Mineral Botol 600 ml",
+        "kategori_id": 2,
+        "satuan_dasar_id": 6,
+        "gudang_default_id": 1,
+        "harga_beli": 2200,
+        "hpp_terakhir": 2200,
+        "harga_jual": 3500,
+        "harga_grosir": 3000,
+        "stok_awal": 240,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 48,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 5,
+        "kode": "BRG-005",
+        "barcode": "8991002000059",
+        "nama": "Teh Celup Melati Isi 25",
+        "kategori_id": 2,
+        "satuan_dasar_id": 3,
+        "gudang_default_id": 1,
+        "harga_beli": 6800,
+        "hpp_terakhir": 6800,
+        "harga_jual": 9000,
+        "harga_grosir": 8200,
+        "stok_awal": 55,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 12,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 6,
+        "kode": "BRG-006",
+        "barcode": "8991002000066",
+        "nama": "Kopi Bubuk Robusta 165 gr",
+        "kategori_id": 2,
+        "satuan_dasar_id": 3,
+        "gudang_default_id": 1,
+        "harga_beli": 12500,
+        "hpp_terakhir": 12500,
+        "harga_jual": 16000,
+        "harga_grosir": 15000,
+        "stok_awal": 40,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 10,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 7,
+        "kode": "BRG-007",
+        "barcode": "8991003000073",
+        "nama": "Biskuit Cokelat Kaleng 300 gr",
+        "kategori_id": 3,
+        "satuan_dasar_id": 1,
+        "gudang_default_id": 1,
+        "harga_beli": 22000,
+        "hpp_terakhir": 22000,
+        "harga_jual": 28000,
+        "harga_grosir": 26500,
+        "stok_awal": 30,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 8,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 8,
+        "kode": "BRG-008",
+        "barcode": "8991003000080",
+        "nama": "Keripik Kentang Original 68 gr",
+        "kategori_id": 3,
+        "satuan_dasar_id": 1,
+        "gudang_default_id": 1,
+        "harga_beli": 7500,
+        "hpp_terakhir": 7500,
+        "harga_jual": 10500,
+        "harga_grosir": 9500,
+        "stok_awal": 72,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 15,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 9,
+        "kode": "BRG-009",
+        "barcode": "8991004000097",
+        "nama": "Deterjen Bubuk Konsentrat 800 gr",
+        "kategori_id": 4,
+        "satuan_dasar_id": 3,
+        "gudang_default_id": 1,
+        "harga_beli": 17500,
+        "hpp_terakhir": 17500,
+        "harga_jual": 22500,
+        "harga_grosir": 21000,
+        "stok_awal": 38,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 10,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      },
+      {
+        "id": 10,
+        "kode": "BRG-010",
+        "barcode": "8991004000103",
+        "nama": "Sabun Cuci Piring Jeruk Nipis 755 ml",
+        "kategori_id": 4,
+        "satuan_dasar_id": 6,
+        "gudang_default_id": 1,
+        "harga_beli": 11800,
+        "hpp_terakhir": 11800,
+        "harga_jual": 15500,
+        "harga_grosir": 14500,
+        "stok_awal": 50,
+        "tgl_saldo_awal": "2026-11-29",
+        "gudang_saldo_awal_id": 1,
+        "stok_minimum": 12,
+        "boleh_minus": false,
+        "deskripsi": "",
+        "catatan": "",
+        "info_tambahan": "",
+        "aktif": true
+      }
+    ],
+    "barangSatuan": [
+      {
+        "id": 1,
+        "barang_id": 1,
+        "satuan_id": 3,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991001000011",
+        "harga_jual_level": 75000,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 2,
+        "barang_id": 2,
+        "satuan_id": 3,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991001000028",
+        "harga_jual_level": 37000,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 3,
+        "barang_id": 3,
+        "satuan_id": 4,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991001000035",
+        "harga_jual_level": 18000,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 4,
+        "barang_id": 4,
+        "satuan_id": 6,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991002000042",
+        "harga_jual_level": 3500,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 5,
+        "barang_id": 4,
+        "satuan_id": 2,
+        "faktor_konversi": 24,
+        "barcode_satuan": "8991002000042-DUS",
+        "harga_jual_level": 72000,
+        "is_default_jual": false,
+        "is_default_beli": false
+      },
+      {
+        "id": 6,
+        "barang_id": 5,
+        "satuan_id": 3,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991002000059",
+        "harga_jual_level": 9000,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 7,
+        "barang_id": 5,
+        "satuan_id": 2,
+        "faktor_konversi": 24,
+        "barcode_satuan": "8991002000059-DUS",
+        "harga_jual_level": 196800,
+        "is_default_jual": false,
+        "is_default_beli": false
+      },
+      {
+        "id": 8,
+        "barang_id": 6,
+        "satuan_id": 3,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991002000066",
+        "harga_jual_level": 16000,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 9,
+        "barang_id": 6,
+        "satuan_id": 2,
+        "faktor_konversi": 24,
+        "barcode_satuan": "8991002000066-DUS",
+        "harga_jual_level": 360000,
+        "is_default_jual": false,
+        "is_default_beli": false
+      },
+      {
+        "id": 10,
+        "barang_id": 7,
+        "satuan_id": 1,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991003000073",
+        "harga_jual_level": 28000,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 11,
+        "barang_id": 7,
+        "satuan_id": 2,
+        "faktor_konversi": 24,
+        "barcode_satuan": "8991003000073-DUS",
+        "harga_jual_level": 636000,
+        "is_default_jual": false,
+        "is_default_beli": false
+      },
+      {
+        "id": 12,
+        "barang_id": 8,
+        "satuan_id": 1,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991003000080",
+        "harga_jual_level": 10500,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 13,
+        "barang_id": 8,
+        "satuan_id": 2,
+        "faktor_konversi": 24,
+        "barcode_satuan": "8991003000080-DUS",
+        "harga_jual_level": 228000,
+        "is_default_jual": false,
+        "is_default_beli": false
+      },
+      {
+        "id": 14,
+        "barang_id": 9,
+        "satuan_id": 3,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991004000097",
+        "harga_jual_level": 22500,
+        "is_default_jual": true,
+        "is_default_beli": true
+      },
+      {
+        "id": 15,
+        "barang_id": 10,
+        "satuan_id": 6,
+        "faktor_konversi": 1,
+        "barcode_satuan": "8991004000103",
+        "harga_jual_level": 15500,
+        "is_default_jual": true,
+        "is_default_beli": true
+      }
+    ],
+    "stokGudang": [
+      {
+        "id": 1,
+        "barang_id": 1,
+        "gudang_id": 1,
+        "qty": 45
+      },
+      {
+        "id": 2,
+        "barang_id": 2,
+        "gudang_id": 1,
+        "qty": 60
+      },
+      {
+        "id": 3,
+        "barang_id": 3,
+        "gudang_id": 1,
+        "qty": 80
+      },
+      {
+        "id": 4,
+        "barang_id": 4,
+        "gudang_id": 1,
+        "qty": 240
+      },
+      {
+        "id": 5,
+        "barang_id": 5,
+        "gudang_id": 1,
+        "qty": 55
+      },
+      {
+        "id": 6,
+        "barang_id": 6,
+        "gudang_id": 1,
+        "qty": 35
+      },
+      {
+        "id": 7,
+        "barang_id": 7,
+        "gudang_id": 1,
+        "qty": 30
+      },
+      {
+        "id": 8,
+        "barang_id": 8,
+        "gudang_id": 1,
+        "qty": 72
+      },
+      {
+        "id": 9,
+        "barang_id": 9,
+        "gudang_id": 1,
+        "qty": 38
+      },
+      {
+        "id": 10,
+        "barang_id": 10,
+        "gudang_id": 1,
+        "qty": 50
+      }
+    ],
+    "kartuStok": [
+      {
+        "id": 1,
+        "tanggal": "2026-11-29",
+        "barang_id": 1,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 1,
+        "no_bukti": "SA-BRG-001",
+        "qty_masuk": 45,
+        "qty_keluar": 0,
+        "saldo_akhir": 45,
+        "hpp_satuan": 64000,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 2,
+        "tanggal": "2026-11-29",
+        "barang_id": 2,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 2,
+        "no_bukti": "SA-BRG-002",
+        "qty_masuk": 60,
+        "qty_keluar": 0,
+        "saldo_akhir": 60,
+        "hpp_satuan": 31500,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 3,
+        "tanggal": "2026-11-29",
+        "barang_id": 3,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 3,
+        "no_bukti": "SA-BRG-003",
+        "qty_masuk": 80,
+        "qty_keluar": 0,
+        "saldo_akhir": 80,
+        "hpp_satuan": 15000,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 4,
+        "tanggal": "2026-11-29",
+        "barang_id": 4,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 4,
+        "no_bukti": "SA-BRG-004",
+        "qty_masuk": 240,
+        "qty_keluar": 0,
+        "saldo_akhir": 240,
+        "hpp_satuan": 2200,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 5,
+        "tanggal": "2026-11-29",
+        "barang_id": 5,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 5,
+        "no_bukti": "SA-BRG-005",
+        "qty_masuk": 55,
+        "qty_keluar": 0,
+        "saldo_akhir": 55,
+        "hpp_satuan": 6800,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 6,
+        "tanggal": "2026-11-29",
+        "barang_id": 6,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 6,
+        "no_bukti": "SA-BRG-006",
+        "qty_masuk": 40,
+        "qty_keluar": 0,
+        "saldo_akhir": 40,
+        "hpp_satuan": 12500,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 7,
+        "tanggal": "2026-11-29",
+        "barang_id": 7,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 7,
+        "no_bukti": "SA-BRG-007",
+        "qty_masuk": 30,
+        "qty_keluar": 0,
+        "saldo_akhir": 30,
+        "hpp_satuan": 22000,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 8,
+        "tanggal": "2026-11-29",
+        "barang_id": 8,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 8,
+        "no_bukti": "SA-BRG-008",
+        "qty_masuk": 72,
+        "qty_keluar": 0,
+        "saldo_akhir": 72,
+        "hpp_satuan": 7500,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 9,
+        "tanggal": "2026-11-29",
+        "barang_id": 9,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 9,
+        "no_bukti": "SA-BRG-009",
+        "qty_masuk": 38,
+        "qty_keluar": 0,
+        "saldo_akhir": 38,
+        "hpp_satuan": 17500,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 10,
+        "tanggal": "2026-11-29",
+        "barang_id": 10,
+        "gudang_id": 1,
+        "jenis_transaksi": "SALDO_AWAL",
+        "ref_id": 10,
+        "no_bukti": "SA-BRG-010",
+        "qty_masuk": 50,
+        "qty_keluar": 0,
+        "saldo_akhir": 50,
+        "hpp_satuan": 11800,
+        "keterangan": "Saldo awal seed sistem",
+        "user_id": 1
+      },
+      {
+        "id": 11,
+        "tanggal": "2026-12-03",
+        "barang_id": 6,
+        "gudang_id": 1,
+        "jenis_transaksi": "PENJUALAN",
+        "ref_id": 1,
+        "no_bukti": "PJ-202612-00001",
+        "qty_masuk": 0,
+        "qty_keluar": 5,
+        "saldo_akhir": 35,
+        "hpp_satuan": 12500,
+        "keterangan": "Penjualan PJ-202612-00001",
+        "user_id": 1
+      }
+    ],
+    "hakAkses": [
+      {
+        "id": 1,
+        "user_id": 1,
+        "modul": "DASHBOARD",
+        "bisa_lihat": true,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 2,
+        "user_id": 1,
+        "modul": "BARANG",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 3,
+        "user_id": 1,
+        "modul": "BARANG_CEPAT",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 4,
+        "user_id": 1,
+        "modul": "LIHAT_HARGA_MODAL",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 5,
+        "user_id": 1,
+        "modul": "KATEGORI_SATUAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 6,
+        "user_id": 1,
+        "modul": "SUPPLIER",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 7,
+        "user_id": 1,
+        "modul": "PELANGGAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 8,
+        "user_id": 1,
+        "modul": "KARYAWAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 9,
+        "user_id": 1,
+        "modul": "GUDANG_TERMIN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 10,
+        "user_id": 1,
+        "modul": "COA",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 11,
+        "user_id": 1,
+        "modul": "PENJUALAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 12,
+        "user_id": 1,
+        "modul": "PEMBELIAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 13,
+        "user_id": 1,
+        "modul": "PERSEDIAAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 14,
+        "user_id": 1,
+        "modul": "STOK_OPNAME",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 15,
+        "user_id": 1,
+        "modul": "KAS_JURNAL",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 16,
+        "user_id": 1,
+        "modul": "LAPORAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 17,
+        "user_id": 1,
+        "modul": "IMPORT_EXPORT",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 18,
+        "user_id": 1,
+        "modul": "BACKUP",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 19,
+        "user_id": 1,
+        "modul": "PENGATURAN",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      },
+      {
+        "id": 20,
+        "user_id": 1,
+        "modul": "USER_AKSES",
+        "bisa_lihat": false,
+        "bisa_tambah": false,
+        "bisa_ubah": false,
+        "bisa_hapus": false,
+        "bisa_buka_ulang": false,
+        "bisa_cetak": false,
+        "bisa_export": false
+      }
+    ]
+  },
+  "trx": {
+    "sequences": {
+      "PJ:202612": 1,
+      "JU:202612": 1
+    },
+    "jualH": [
+      {
+        "id": 1,
+        "no_bukti": "PJ-202612-00001",
+        "tanggal": "2026-12-03",
+        "pelanggan_id": 1,
+        "sales_id": null,
+        "gudang_id": 1,
+        "termin_id": 1,
+        "tgl_jatuh_tempo": "2026-12-03",
+        "cara_bayar": "TUNAI",
+        "subtotal": 80000,
+        "diskon_persen": 0,
+        "diskon_nominal": 0,
+        "ppn_persen": 0,
+        "ppn_nominal": 0,
+        "total": 80000,
+        "dibayar": 80000,
+        "kembalian": 0,
+        "sisa_piutang": 0,
+        "status": "LUNAS",
+        "alasan_batal": null,
+        "keterangan": "",
+        "user_id": 1,
+        "created_at": "2026-12-03T15:58:05.458Z"
+      }
+    ],
+    "jualD": [
+      {
+        "id": 1,
+        "jual_id": 1,
+        "no_urut": 1,
+        "barang_id": 6,
+        "satuan_id": 3,
+        "faktor_konversi": 1,
+        "qty": 5,
+        "qty_dasar": 5,
+        "harga_satuan": 16000,
+        "diskon_persen": 0,
+        "subtotal": 80000,
+        "hpp": 12500,
+        "is_retur": false,
+        "ref_detail_id": null
+      }
+    ],
+    "returJualH": [],
+    "returJualD": [],
+    "terimaPiutangH": [],
+    "terimaPiutangD": [],
+    "beliH": [],
+    "beliD": [],
+    "returBeliH": [],
+    "returBeliD": [],
+    "bayarHutangH": [],
+    "bayarHutangD": [],
+    "mutasiH": [],
+    "mutasiD": [],
+    "opnameH": [],
+    "opnameD": [],
+    "kasH": [],
+    "jurnalH": [
+      {
+        "id": 1,
+        "no_bukti": "JU-202612-00001",
+        "tanggal": "2026-12-03",
+        "jenis_sumber": "PENJUALAN",
+        "ref_id": 1,
+        "ref_no_bukti": "PJ-202612-00001",
+        "keterangan": "Jurnal otomatis penjualan PJ-202612-00001",
+        "total_debet": 142500,
+        "total_kredit": 142500,
+        "status": "POSTED",
+        "created_at": "2026-12-03T15:58:05.458Z"
+      }
+    ],
+    "jurnalD": [
+      {
+        "id": 1,
+        "jurnal_id": 1,
+        "no_urut": 1,
+        "coa_id": 1,
+        "coa_kode": "1-1001",
+        "coa_nama": "Kas Tunai",
+        "debet": 80000,
+        "kredit": 0,
+        "keterangan": "Jurnal otomatis penjualan PJ-202612-00001"
+      },
+      {
+        "id": 2,
+        "jurnal_id": 1,
+        "no_urut": 2,
+        "coa_id": 10,
+        "coa_kode": "4-1001",
+        "coa_nama": "Pendapatan Penjualan",
+        "debet": 0,
+        "kredit": 80000,
+        "keterangan": "Jurnal otomatis penjualan PJ-202612-00001"
+      },
+      {
+        "id": 3,
+        "jurnal_id": 1,
+        "no_urut": 3,
+        "coa_id": 12,
+        "coa_kode": "5-1001",
+        "coa_nama": "Harga Pokok Penjualan (HPP)",
+        "debet": 62500,
+        "kredit": 0,
+        "keterangan": "Jurnal otomatis penjualan PJ-202612-00001"
+      },
+      {
+        "id": 4,
+        "jurnal_id": 1,
+        "no_urut": 4,
+        "coa_id": 4,
+        "coa_kode": "1-1301",
+        "coa_nama": "Persediaan Barang Dagang",
+        "debet": 0,
+        "kredit": 62500,
+        "keterangan": "Jurnal otomatis penjualan PJ-202612-00001"
+      }
+    ],
+    "tutupBuku": []
+  }
+}

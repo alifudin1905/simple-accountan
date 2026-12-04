@@ -1,0 +1,28 @@
+appId: com.toko.akuntansi
+productName: TOKO Akuntansi
+copyright: Copyright © 2026 TOKO
+directories:
+  output: release/windows
+files:
+  - dist/**/*
+  - electron/**/*
+  - package.json
+asar: true
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+  artifactName: ${productName}-Setup-${version}-${arch}.${ext}
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: TOKO Akuntansi
+portable:
+  artifactName: ${productName}-Portable-${version}-${arch}.${ext}

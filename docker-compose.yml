@@ -1,0 +1,49 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: toko-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${PGDATABASE:-toko_db}
+      POSTGRES_USER: ${PGUSER:-toko_user}
+      POSTGRES_PASSWORD: ${PGPASSWORD:-toko_secret_password}
+    ports:
+      - "${PGPORT:-5432}:5432"
+    volumes:
+      - toko_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER:-toko_user} -d ${PGDATABASE:-toko_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  toko-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: toko-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      NODE_ENV: production
+      PORT: 3000
+      PGHOST: postgres
+      PGPORT: 5432
+      PGDATABASE: ${PGDATABASE:-toko_db}
+      PGUSER: ${PGUSER:-toko_user}
+      PGPASSWORD: ${PGPASSWORD:-toko_secret_password}
+      PGSSL: "false"
+      JWT_SECRET: ${JWT_SECRET:-change-this-in-production-min-32-chars}
+      JWT_REFRESH_SECRET: ${JWT_REFRESH_SECRET:-change-this-refresh-secret-min-32-chars}
+    ports:
+      - "${PORT:-3000}:3000"
+    volumes:
+      - toko_data:/app/data
+      - toko_backups:/app/backups
+
+volumes:
+  toko_pgdata:
+  toko_data:
+  toko_backups:

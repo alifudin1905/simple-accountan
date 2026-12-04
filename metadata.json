@@ -1,0 +1,6 @@
+{
+  "name": "Remix TOKO — Sistem Akuntansi \u0026 Inventori",
+  "description": "Aplikasi akuntansi, kasir, dan inventori multi-pengguna berbasis PostgreSQL untuk Web, Android, dan Windows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

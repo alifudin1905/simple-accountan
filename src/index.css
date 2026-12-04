@@ -1,0 +1,52 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  body {
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-tabular {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.label-127-print-area {
+  display: none;
+}
+
+@media print {
+  body.printing-label-127 {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+  body.printing-label-127 > *:not(.label-127-print-area) {
+    display: none !important;
+  }
+  body.printing-label-127 .label-127-print-area {
+    display: block !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #ffffff !important;
+  }
+  body.printing-label-127 .label-127-sheet {
+    page-break-after: always;
+    break-after: page;
+  }
+  body.printing-label-127 .label-127-sheet:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}

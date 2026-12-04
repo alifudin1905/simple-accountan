@@ -1,0 +1,46 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "TOKO: Jalankan Web Server (Dev)",
+      "type": "npm",
+      "script": "dev",
+      "isBackground": true,
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "TOKO: Jalankan Desktop Electron (Dev)",
+      "type": "npm",
+      "script": "electron:dev",
+      "problemMatcher": []
+    },
+    {
+      "label": "TOKO: Build Windows (.exe)",
+      "type": "npm",
+      "script": "build:exe",
+      "problemMatcher": []
+    },
+    {
+      "label": "TOKO: Setup & Sync Android Studio",
+      "type": "npm",
+      "script": "setup:android",
+      "problemMatcher": []
+    },
+    {
+      "label": "TOKO: Buka Project di Android Studio",
+      "type": "npm",
+      "script": "cap:open",
+      "problemMatcher": []
+    },
+    {
+      "label": "TOKO: Build Android Debug (.apk)",
+      "type": "npm",
+      "script": "build:apk",
+      "problemMatcher": []
+    }
+  ]
+}
